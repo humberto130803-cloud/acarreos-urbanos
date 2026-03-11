@@ -1,0 +1,53 @@
+{
+  "google": {
+    "name": "Acarreos Urbanos",
+    "category": "Servicio de mudanzas",
+    "address": "Plaza Carolina, Av. José Agustín Arango, Panamá, Provincia de Panamá",
+    "phone": "6433-9295",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 8 a.m. a 5 p.m., Copiar el horario de atención"
+    },
+    "rating": "5.0",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Rodolfo Castillo gonzalez\n4 opiniones",
+        "stars": "5",
+        "text": "Excelente servicio rapido puntual sin contratiempo"
+      },
+      {
+        "name": "Rodolfo Castillo gonzalez\n4 opiniones",
+        "stars": "5",
+        "text": "Excelente servicio rapido puntual sin contratiempo"
+      },
+      {
+        "name": "Patrizia Velasquez\n2 opiniones",
+        "stars": "5",
+        "text": "LOS RECOMIENDO, MUY ATENTOS Y PUNTUALES."
+      },
+      {
+        "name": "Patrizia Velasquez\n2 opiniones",
+        "stars": "5",
+        "text": "LOS RECOMIENDO, MUY ATENTOS Y PUNTUALES."
+      },
+      {
+        "name": "Danny José Velásquez Albano\n1 opinión",
+        "stars": "5",
+        "text": "Excelente servicio! Super recomendados!!"
+      },
+      {
+        "name": "Danny José Velásquez Albano\n1 opinión",
+        "stars": "5",
+        "text": "Excelente servicio! Super recomendados!!"
+      }
+    ],
+    "photos_downloaded": []
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T11:08:57.054083"
+}
